@@ -1,6 +1,6 @@
-# Pixai-Tagger-ONNX
+# Pixai-Tagger-ONNX-comfyui-node
 
-集成了自适应图片预览、可折叠高级设置、独立可调长提示词输出框与单一连线导出端口的中文 UI ComfyUI 单节点图像反推工具。
+集成了自适应图片预览、可折叠高级设置、独立可调长提示词输出框与单一连线导出端口的中文 UI ComfyUI 单节点图像反推工具（节点名称：`Pixai-Tagger-ONNX`）。
 
 ## 节点布局（从上到下）
 
