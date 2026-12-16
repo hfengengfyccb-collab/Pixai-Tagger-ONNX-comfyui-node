@@ -1,0 +1,13 @@
+[project]
+name = "pixai-tagger-onnx"
+description = "Full-featured single-node ONNX image tagger / reverse-prompt node for ComfyUI supporting PixAI Tagger v1.0, WD14, and Danbooru-style ONNX taggers."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = ["onnxruntime", "numpy", "pillow"]
+
+[project.urls]
+Repository = "https://github.com/hfengengfyccb-collab/Pixai-Tagger-ONNX"
+
+[tool.comfy]
+PublisherId = "hfengengfyccb-collab"
+DisplayName = "Pixai-Tagger-ONNX"
